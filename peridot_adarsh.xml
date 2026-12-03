@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project name="LuCiFySy/android_device_xiaomi_peridot" path="device/xiaomi/peridot" remote="github" revision="infinityx-peridot" />
+  <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="lineage-24.0" />
+  <project name="PixelOS-Devices/android_kernel_xiaomi_sm8635" path="kernel/xiaomi/sm8635" remote="github" revision="seventeen" />
+  <project name="PixelOS-Devices/android_kernel_xiaomi_sm8635-devicetrees" path="kernel/xiaomi/sm8635-devicetrees" remote="github" revision="seventeen" />
+  <project name="PixelOS-Devices/android_kernel_xiaomi_sm8635-modules" path="kernel/xiaomi/sm8635-modules" remote="github" revision="seventeen" />
+  <project name="TheMuppets/proprietary_vendor_xiaomi_peridot" path="vendor/xiaomi/peridot" remote="github" revision="lineage-24.0" />
+</manifest>

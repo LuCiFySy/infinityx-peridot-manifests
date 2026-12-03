@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <project path="packages/apps/LunarisDolby" name="crdroidandroid/android_packages_apps_LunarisDolby" revision="17.0" />
+  <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" revision="16.0" />
+  <project path="device/xiaomi/peridot-miuicamera" name="PixelOS-Devices/android_device_xiaomi_peridot-miuicamera" revision="seventeen" />
+  <project path="vendor/xiaomi/peridot-miuicamera" name="NoPrincessHere/proprietary_vendor_xiaomi_peridot-miuicamera" revision="seventeen" remote="gitlab" />
+</manifest>
